@@ -1,0 +1,23 @@
+# class student:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+
+# student1 = student("tanmay", 22)
+# student2 = student("rahul", 15)
+# print(student1.name)
+# print(student1.age)
+# print(student2.name)
+# print(student2.age)
+
+class student:
+    def __init__ (self, name, age):
+        self.name = name
+        self.age = age
+
+student1 = student("ram", 22)
+student2 = student("laxman", 15)
+print(student1.name)
+print(student1.age)
+print(student2.name)
+print(student2.age)

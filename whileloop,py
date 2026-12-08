@@ -1,0 +1,91 @@
+# for vs while
+# for
+# for i in range(1, 6):
+#     print(i)
+
+# Matlab:
+
+# 1 se 5 tak jao.
+
+# while
+# i = 1
+
+# while i <= 5:
+#     print(i)
+#     i += 1
+
+# Matlab:
+
+# Jab tak i <= 5 hai, repeat karo.
+
+# Dono ka output same:
+
+# 1
+# 2
+# 3
+# 4
+# 5
+# 🔥 Example: Even numbers
+
+# 1 se 10 tak even numbers print:
+
+# i = 1
+
+# while i <= 10:
+#     if i % 2 == 0:
+#         print(i)
+#     i = i + 1
+
+# Output:
+
+# 2
+# 4
+# 6
+# 8
+# 10
+
+# Yahan 3 cheezein ho rahi hain:
+
+# while i <= 10:       # kab tak?
+# if i % 2 == 0:       # even hai?
+# i = i + 1            # next number
+# 🎯 while kab use karna hai?
+
+# Jab question mein idea ho:
+
+# "Jab tak..."
+
+# Examples:
+
+# Jab tak number 100 nahi hota
+# Jab tak user 0 nahi deta
+# Jab tak password correct nahi hota
+# Jab tak condition true hai
+# Jab tak game chal raha hai
+# Example:
+# password = ""
+
+# while password != "1234":
+#     password = input("Password: ")
+
+# print("Login Successful")
+
+
+# ⭐ Ek rule yaad rakho
+
+# while loop mein normally 3 cheezein dekho:
+
+# i = 1              # Starting
+
+# while i <= 5:      # Condition
+#     print(i)
+#     i += 1         # Update
+
+# Starting → Condition → Update
+
+# Ye teen samajh gaye to while loop samajh gaye. 💪
+
+i=1
+while i <= 5:
+ print(i)
+i+=1
